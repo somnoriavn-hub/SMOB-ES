@@ -124,3 +124,4 @@ jobs:
         with:
           name: SMOB-Somnoria-ESP-APK
           path: apk_final/*.apk
+          retention-days: 1
